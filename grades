@@ -1,0 +1,44 @@
+name = input("Enter Student Name: ")
+
+m1 = int(input("Enter Marks of Subject 1: "))
+m2 = int(input("Enter Marks of Subject 2: "))
+m3 = int(input("Enter Marks of Subject 3: "))
+m4 = int(input("Enter Marks of Subject 4: "))
+m5 = int(input("Enter Marks of Subject 5: "))
+
+total = m1 + m2 + m3 + m4 + m5
+percentage = total / 5
+
+print("Total Marks =", total)
+print("Percentage =", percentage)
+
+if percentage >= 90:
+    grade = "A+"
+    division = "First Division"
+    rank = "Excellent"
+elif percentage >= 75:
+    grade = "A"
+    division = "First Division"
+    rank = "Very Good"
+elif percentage >= 60:
+    grade = "B"
+    division = "Second Division"
+    rank = "Good"
+elif percentage >= 40:
+    grade = "C"
+    division = "Third Division"
+    rank = "Average"
+else:
+    grade = "F"
+    division = "No Division"
+    rank = "Fail"
+
+if percentage >= 40:
+    result = "Pass"
+else:
+    result = "Fail"
+
+print("Grade =", grade)
+print("Division =", division)
+print("Rank =", rank)
+print("Result =", result)
